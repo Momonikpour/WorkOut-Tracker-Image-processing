@@ -1,0 +1,5 @@
+opencv-python
+numpy
+mediapipe
+# optional: spoken voice feedback
+pyttsx3
